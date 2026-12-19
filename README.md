@@ -1,5 +1,7 @@
 # Cove Savings
 
+[![GitHub Actions](https://github.com/choux30/react-savings-onboarding/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/choux30/react-savings-onboarding/actions/workflows/ci.yml)
+
 A five-step React and TypeScript application for practicing account opening with a keyboard, a mouse or a touch screen. The demo accepts fictional information only. It cannot create accounts, verify an identity, move money or contact an applicant.
 
 **Local results** · 44 passing unit and component tests · 28 passing Chromium scenarios · 1 passing Firefox repeat · 0 axe violations on each of 5 screens.
