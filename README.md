@@ -4,7 +4,7 @@
 
 A five-step React and TypeScript application for practicing account opening with a keyboard, a mouse or a touch screen. The demo accepts fictional information only. It cannot create accounts, verify an identity, move money or contact an applicant.
 
-**Local results** · 44 passing unit and component tests · 28 passing Chromium scenarios · 1 passing Firefox repeat · 0 axe violations on each of 5 screens.
+**[Live demo](https://onboarding.kaseymerschoff.com/)** · 44 passing unit and component tests · 28 passing Chromium scenarios · 1 passing Firefox repeat · 0 axe violations on each of 5 screens.
 
 [Read the test record](docs/verification.txt) · [Run locally](#run-locally) · [Try the failure scenarios](#recovery-scenarios)
 
